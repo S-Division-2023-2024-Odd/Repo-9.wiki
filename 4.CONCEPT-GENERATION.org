@@ -1,0 +1,11 @@
+* 4.1 Establishing Function
+
+List of all function identified:
+|Sl.No |Functions          |
+|1     |Medication Storage |
+|2     |Keypad Input       |
+|3     |Refill Notification|
+|4     |Semi Automatic     |
+|5     |Dispense Medication|
+|6     |Display Information|
+|7     |Prescription Input |
