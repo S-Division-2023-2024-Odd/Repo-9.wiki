@@ -1,0 +1,7 @@
+Assign weight to the objectives
+|Objectives|Weight
+|sensor|
+|quality|
+|Semi automatic|
+|user friendly|
+|Portable|
