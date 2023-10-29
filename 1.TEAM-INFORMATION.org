@@ -1,5 +1,5 @@
    |NAME                  |SRN NO         |EMAIL                     |
-   |1 Shailesh            |01fe23bee102   |[[01fe23bee102@kletech.ac.in]]|                               
-   |2 Abhishek            |01fe23bee      |                          |
-   |3 Haripriya           |01fe23bee104   |[[01fe23bee104@kletech.ac.in]]|                                 
-   |4 Rachana             |01fe23bee106   |[[01fe23bee106@kletech.ac.in]]  |                        
+   |1 Shailesh            |01fe23bee102   |[[https://01fe23bee102@kletech.ac.in/]]|
+   |2 Abhishek            |01fe23bee      |                        |
+   |3 Haripriya           |01fe23bee104   |01fe23bee104@kletech.ac.in|                                 
+   |4 Rachana             |01fe23bee106   |01fe23bee106@kletech.ac.in|                        
