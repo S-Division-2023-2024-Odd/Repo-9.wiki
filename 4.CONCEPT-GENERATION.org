@@ -11,5 +11,11 @@ List of all function identified:
 |7     |Accept the user Input|        
 |8     |Safety measures of dispenser|
 |9     |Alert the user of dispenser|  
-** FUNCTION TREE
+
+4.2 FUNCTION TREE
+
+![WhatsApp Image 2023-10-30 at 20 03 42_79cd33d1](https://github.com/S-Division-2023-2024-Odd/Repo-9/assets/147736533/9d6c567d-d22e-498b-96b6-a5666cd6c5ac)
+
+
+
 
