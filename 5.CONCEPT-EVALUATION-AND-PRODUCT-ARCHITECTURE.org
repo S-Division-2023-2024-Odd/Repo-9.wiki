@@ -10,43 +10,43 @@ Assign weight to the objectives
 * 5.1 PUGH CHART
 |Design|	Weights|Design 1|	Design 2|	Design 3|	Design 4|
 
-|Sense|4|                               -                                       ++                     |Datum|        
-|Hyigenic|5|                            ++                                       -                      |Datum|
-|Semi automatic|5|                       +                                        +                     |Datum|       
-|user friendly|5|                        -                                        +                     |Datum|             
-|Portable|6|                            ++                                       +                     |Datum|
-|Cost|5|                                 +                                       --                     |Datum| 
-|Durability|7|                          ++                                       +                     |Datum|
-|Score(+)|                              46                                       31                     0
-|Score(-)|                               9                                        15                     0
-|Total|                                  37                                       16                     0
+|Sense|4|                                 -                                          ++                     |Datum|                      +
+|Hyigenic|5|                              ++                                         -                      |Datum|                      +
+|Semi automatic|5|                         +                                         +                     |Datum|                       -  
+|user friendly|5|                          -                                         +                     |Datum|                       ++                    
+|Portable|6|                              ++                                         +                     |Datum|                       ++
+|Cost|5|                                   +                                         --                     |Datum|                      +
+|Durability|7|                            ++                                         +                     |Datum|                       --
+|Score(+)|                                46                                        31                     0                             36
+|Score(-)|                                9                                         15                     0                             19                            
+|Total|                                   37                                        16                     0                             17
 ** 5.2 JUSTIFICATION FOR GIVEN SCORE
 |Design no|Objectives|	Score Allocated|Justifications for the score|
-|1||Sense|                        -                                    
-   |Hygienic|                     ++
-   |Semi automatic|               +
-   |user friendly|                -
-   |Portable|                     ++
-   |Cost|                         +
-   |Durability|                   ++
-|2||Sense|
-   |Hygienic|
-   |Semi automatic|
-   |user friendly|
-   |Portable|
-   |Cost|
-   |Durability|
-|3|
-  |Hygienic|
-  |Semi automatic|
-  |user friendly|
-  |Portable|
-  |Cost|
-  |Durability|
-|4|
-  |Hygienic|
-  |Semi automatic|
-  |user friendly|
-  |Portable|
-  |Cost|
-  |Durability|
+|1||Sense|                                                                -                                    
+   |Hygienic|                                                            ++
+   |Semi automatic|                                                       +
+   |user friendly|                                                        -
+   |Portable|                                                            ++
+   |Cost|                                                                 +
+   |Durability|                                                          ++
+|2||Sense|                                                               ++
+   |Hygienic|                                                            -
+   |Semi automatic|                                                      +
+   |user friendly|                                                       +
+   |Portable|                                                            +
+   |Cost|                                                                --
+   |Durability|                                                          +
+|3||Sense|                                                            |Datum|
+  |Hygienic|                                                          |Datum|                                                    
+  |Semi automatic|                                                    |Datum|
+  |user friendly|                                                     |Datum|    
+  |Portable|                                                          |Datum|
+  |Cost|                                                              |Datum|
+  |Durability|                                                        |Datum|
+|4||Sense|                                                              +
+  |Hygienic|                                                            +
+  |Semi automatic|                                                      -
+  |user friendly|                                                       ++
+  |Portable|                                                            ++
+  |Cost|                                                                +
+  |Durability|                                                          --
