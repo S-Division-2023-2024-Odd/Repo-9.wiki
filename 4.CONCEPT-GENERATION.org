@@ -12,6 +12,9 @@ List of all function identified:
 |8     |Safety measures of dispenser|
 |9     |Alert the user of dispenser|
 
+4.2 FUNCTION TREE
+
+![WhatsApp Image 2023-10-30 at 20 41 31_bc2809aa](https://github.com/S-Division-2023-2024-Odd/Repo-9/assets/147736533/314f40bb-7439-4a49-97a1-17cc10c74cdb)
 
 
 
