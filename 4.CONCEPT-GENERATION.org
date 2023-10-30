@@ -12,9 +12,3 @@ List of all function identified:
 |8     |Safety measures of dispenser|
 |9     |Alert the user of dispenser|
 
-
-
-
-
-![image](https://github.com/S-Division-2023-2024-Odd/Repo-9/assets/147736533/61154057-0a52-4509-b26b-a593aa85eaf6)
-
