@@ -10,9 +10,7 @@ List of all function identified:
 |6     |Display Information of medicine|
 |7     |Accept the user Input|        
 |8     |Safety measures of dispenser|
-|9     |Alert the user of dispenser|  
-
-4.2 FUNCTION TREE
+|9     |Alert the user of dispenser|
 
 
 
