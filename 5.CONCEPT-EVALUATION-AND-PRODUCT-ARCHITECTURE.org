@@ -1,7 +1,52 @@
 Assign weight to the objectives
 |Objectives|Weight
-|sensor|
-|quality|
-|Semi automatic|
-|user friendly|
-|Portable|
+|sensor|4|
+|quality|5|
+|Semi automatic|5|
+|user friendly|5|
+|Portable|6|
+|Cost|5|
+|Durability|7|
+* 5.1 PUGH CHART
+|Design|	Weights|Design 1|	Design 2|	Design 3|	Design 4|
+
+|sensor|4|                                                      |Datum|
+|quality|5|                                                     |Datum|
+|Semi automatic|5|                                              |Datum|
+|user friendly|5|                                               |Datum|                                              
+|Portable|6|                                                    |Datum|
+|Cost|5|                                                        |Datum|
+|Durability|7|                                                  |Datum|
+|Score(+)|
+|Score(-)|
+|Total|
+** 5.2 JUSTIFICATION FOR GIVEN SCORE
+|Design no|Objectives|	Score Allocated|Justifications for the score|
+|1||sensor|4| 
+   |quality|
+   |Semi automatic|
+   |user friendly|
+   |Portable|
+   |Cost|
+   |Durability|
+|2|sensor|
+  |quality|
+  |Semi automatic|
+   |user friendly|
+   |Portable|
+   |Cost|
+   |Durability|
+|3|sensor|
+  |quality|
+  |Semi automatic|
+   |user friendly|
+   |Portable|
+   |Cost|
+   |Durability|
+|4|sensor|
+  |quality|
+  |Semi automatic|
+   |user friendly|
+   |Portable|
+   |Cost|
+   |Durability|
