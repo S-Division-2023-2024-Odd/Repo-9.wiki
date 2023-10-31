@@ -43,10 +43,10 @@ Assign weight to the objectives
   |Portable|                    |Datum|                     As reference
   |Cost|                        |Datum|                     As reference
   |Durability|                  |Datum|                     As reference
-|4||Sense|                                                                               +                         It is more sensible than datum
-  |Hygienic|                                                                             +                         It is hygienic than datum
-  |Semi automatic|                                                                       -                         It is less automatic than datum
-  |user friendly|                                                                        ++                        It is more user friendly
-  |Portable|                                                                             0                         It is more portable than datum
-  |Cost|                                                                                  +                        It has a cost same as datum
-  |Durability|                                                                           --                        It has less durability than datum
+|4||Sense|                  |                                                           +                         It is more sensible than datum
+  |Hygienic|                 |                                                            +                         It is hygienic than datum
+  |Semi automatic|           |                                                            -                         It is less automatic than datum
+  |user friendly|            |                                                            ++                        It is more user friendly
+  |Portable|                 |                                                            0                         It is more portable than datum
+  |Cost|                     |                                                             +                        It has a cost same as datum
+  |Durability|               |                                                            --                        It has less durability than datum
