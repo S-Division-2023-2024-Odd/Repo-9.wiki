@@ -4,17 +4,17 @@
 |Name:|Shailesh Patil	
 |Address:|Almel,Vijaypur
 |Email:|[[01fe23bee102@kletech.ac.in][01fe23bee102@kletech.ac.in]]
-|Interest:|Sports
-|Specialskill:|None
+|Interest:|Sports|
+|Specialskill:|None|
 |Github:|[[http://github.com/Shailesh12112004][http://github.com/Shailesh12112004]]
 
 2
 
-|Image:|
-|Name:|	
-|Address:|
-|Email:|
-|Interest:|
+|Image:|   |
+|Name:|	Rachana B Yandigeri|
+|Address:|Guledgudd,Bagalkot|
+|Email:|01fe23bee106@kletech.ac.in|
+|Interest:|Making crafts|
 |Specialskill:|
 |Github:|
 
