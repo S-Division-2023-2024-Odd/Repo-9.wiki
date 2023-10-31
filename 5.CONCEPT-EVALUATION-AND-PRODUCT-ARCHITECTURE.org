@@ -60,7 +60,7 @@
 [[<a href="https://ibb.co/3ChLvMX"><img src="https://i.ibb.co/QKm1kCB/concept-1.jpg" alt="concept-1" border="0"></a>]]
 
 ** 5.4 FUNCTION CLUSTER
-[[https://ibb.co/nPN7T7![function cluster](https://github.com/S-Division-2023-2024-Odd/Repo-9/assets/147723875/8f012428-8c98-4193-bf19-83d7f05c9490)
+
 
 ** LIST OF SUBSYSTEM
 |SL NO|SUBSYSTEM|
