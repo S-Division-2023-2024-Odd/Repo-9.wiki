@@ -1,4 +1,4 @@
-* ** Assign weight to the objectives
+** Assign weight to the objectives
 |Objectives|Weight
 |Sense|4|
 |Hygienic|5|
@@ -62,7 +62,10 @@
 ** 5.4 FUNCTION CLUSTER
 [[https://ibb.co/nPN7T7
 
-LIST OF SUBSYSTEM
+** LIST OF SUBSYSTEM
 |SL NO|SUBSYSTEM|
 |-----|---------|
-
+|01|Handling unit|
+|02|Dispensing unit|
+|03|Altering unit|
+|04|Safety unit|
