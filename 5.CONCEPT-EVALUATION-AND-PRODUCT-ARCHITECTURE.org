@@ -6,9 +6,6 @@
 |user friendly|5|
 |Portable|6|
 |Cost|5|
-|Portable|6|
-|Cost|5|
-|Durability|7|
 |Durability|7|
 ** 5.1 PUGH CHART
 |Design|	Weights|Design 1|	Design 2|	Design 3|	Design 4|
@@ -58,5 +55,10 @@
 |  |Cost|   +  | It has a cost same as datum|
 |  |Durability|  -- |    It has less durability than datum|
 
-** 5.3 SELECTED DESIGN
+
+
+
+
+
+
 
