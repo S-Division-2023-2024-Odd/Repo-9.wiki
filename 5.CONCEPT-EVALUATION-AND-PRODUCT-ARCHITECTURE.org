@@ -1,4 +1,4 @@
-Assign weight to the objectives
+** Assign weight to the objectives
 |Objectives|Weight
 |Sense|4|
 |Hygienic|5|
@@ -21,32 +21,36 @@ Assign weight to the objectives
 |Score(-)|       |                         9 |                        15 |         0|                             19 |                           
 |Total|          |                         25 |                       16 |           0 |                            5|
 ** 5.2 JUSTIFICATION FOR GIVEN SCORE
-|Design no|Objectives|	Score Allocated|Justifications for the score|
-|1||Sense|                           -  |                      It has less sense power than datum   
-   |Hygienic|                     ++ |                      It is more hygienic than datum
-   |Semi automatic|                      + |                       It is  automatic than datum
-   |user friendly|                         - |                       It is less user friendly than datum
-   |Portable|                           0|                        It is more portable than datum
-   |Cost|                             +|                        It is more costly than datum
-   |Durability|                      ++|                       It is more durable than datum
-|2||Sense|                            ++|                       It is more sensible than datum
-   |Hygienic|                           - |                       It is less hygienic than datum
-   |Semi automatic|                          +|                        It is automatic than datum                       
-   |user friendly|                               +|                        It is more user friendly than datum
-   |Portable|                         + |           It stores same number of medicine as than datum
-   |Cost|                                        -- |                       It has more cost than datum
-   |Durability|                        + |                       It has same durability as of datum
-|3||Sense|                      |Datum|                     As reference
-  |Hygienic|                    |Datum|                     As reference                                                  
-  |Semi automatic|              |Datum|                     As reference
-  |user friendly|               |Datum|                     As reference
-  |Portable|                    |Datum|                     As reference
-  |Cost|                        |Datum|                     As reference
-  |Durability|                  |Datum|                     As reference
-|4||Sense|                  |                                                           +                         It is more sensible than datum
-  |Hygienic|                 |                                                            +                         It is hygienic than datum
-  |Semi automatic|           |                                                            -                         It is less automatic than datum
-  |user friendly|            |                                                            ++                        It is more user friendly
-  |Portable|                 |                                                            0                         It is more portable than datum
-  |Cost|                     |                                                             +                        It has a cost same as datum
-  |Durability|               |                                                            --                        It has less durability than datum
+|Design no|Objectives|Score Allocated|Justifications for the score|
+|---------|----------|---------------|----------------------------|
+|1|Sense|-  |It is less than datum|
+| |Hygienic| ++| It is more hygienic than datum|
+| |Semi automatic| + |It is  automatic than datum|                    
+| |User friendly|+|It is more than datum|
+| |Portable| 0|It is more portable than datum|
+| |Cost| +| It is more costly than datum|
+| |Durability|++| It is more durable than datum|
+
+|2|Sense| ++| It is more sensible than datum|
+| |Hygienic|- |   It is less hygienic than datum|
+| |Semi automatic|   +|  It is automatic than datum |                      
+| |user friendly|   +|  It is more user friendly than datum|
+| |Portable| +|It is more portable than datum|                        
+| |Cost|   -- |  It has more cost than datum|
+| |Durability|    + | It has same durability as of datum|
+
+|3|Sense|  Datum|  As reference|
+|  |Hygienic|   Datum|  As reference |                                                 
+|  |Semi automatic| Datum|As reference|
+| |user friendly|  Datum|   As reference|
+|  |Portable|  Datum|  As reference|
+|  |Cost|    Datum|  As reference|
+| |Durability|  Datum| As reference|
+
+|4|Sense|   + |It is more sensible than datum|
+|  |Hygienic| + |  It is hygienic than datum|
+| |Semi automatic|  - | It is less automatic than datum|
+|  |user friendly| ++|  It is more user friendly than datum|
+|  |Portable| 0|  It is more portable than datum|
+|  |Cost|   +  | It has a cost same as datum|
+|  |Durability|  -- |    It has less durability than datum|
