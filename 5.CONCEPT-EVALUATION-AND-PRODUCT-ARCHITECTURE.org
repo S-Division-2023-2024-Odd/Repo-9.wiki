@@ -56,8 +56,13 @@
 |  |Durability|  -- |    It has less durability than datum|
 
 
-** SELECTED CONCEPT
+** 5.3 SELECTED CONCEPT
 [[<a href="https://ibb.co/3ChLvMX"><img src="https://i.ibb.co/QKm1kCB/concept-1.jpg" alt="concept-1" border="0"></a>]]
 
+** 5.4 FUNCTION CLUSTER
+[[https://ibb.co/nPN7T7
 
+LIST OF SUBSYSTEM
+|SL NO|SUBSYSTEM|
+|-----|---------|
 
