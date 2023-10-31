@@ -1,4 +1,4 @@
-**  Assign weight to the objectives
+* ** Assign weight to the objectives
 |Objectives|Weight
 |Sense|4|
 |Hygienic|5|
@@ -56,9 +56,8 @@
 |  |Durability|  -- |    It has less durability than datum|
 
 
-
-
-
+** SELECTED CONCEPT
+[[<a href="https://ibb.co/3ChLvMX"><img src="https://i.ibb.co/QKm1kCB/concept-1.jpg" alt="concept-1" border="0"></a>]]
 
 
 
