@@ -54,3 +54,5 @@
 |  |Portable| 0|  It is more portable than datum|
 |  |Cost|   +  | It has a cost same as datum|
 |  |Durability|  -- |    It has less durability than datum|
+
+** 5.3 SELECTED DESIGN
