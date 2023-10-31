@@ -13,10 +13,10 @@
 |Image:|   |
 |Name:|	Rachana B Yandigeri|
 |Address:|Guledgudd,Bagalkot|
-|Email:|01fe23bee106@kletech.ac.in|
+|Email:|[[01fe23bee106@kletech.ac.in][01fe23bee106@kletech.ac.in]]
 |Interest:|Making crafts|
 |Specialskill:|
-|Github:|
+|Github:|[[http://github.com/Rachanabyandigeri][http://github.com/Rachanabyandigeri]]
 
 3
 |Image:|
