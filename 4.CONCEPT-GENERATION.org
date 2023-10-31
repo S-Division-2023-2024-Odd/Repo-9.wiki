@@ -20,7 +20,7 @@ List of all function identified:
 
 ** CONCEPT DESIGN
 
-[[<a href="https://ibb.co/3ChLvMX"><img src="https://i.ibb.co/QKm1kCB/concept-1.jpg" alt="concept-1" border="0"></a>]]
+
 
 
 2)
