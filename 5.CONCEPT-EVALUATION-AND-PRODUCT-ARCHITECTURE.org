@@ -1,4 +1,4 @@
-* ** Assign weight to the objectives
+**  Assign weight to the objectives
 |Objectives|Weight
 |Sense|4|
 |Hygienic|5|
