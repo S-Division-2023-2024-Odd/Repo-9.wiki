@@ -71,3 +71,11 @@
 |04|Safety unit|
 
 ** 5.5 INTERACTION BETWEEN SUBSYSTEMS
+|Handling unit|Alerting unit|Dispensing unit|
+|-------------|-------------|---------------|
+|Spatial|-|Yes|
+|Data|-|-|
+|Material|-|-|
+
+|Alerting unit|Dispensing unit|Handling uni|
+|Spatial|
