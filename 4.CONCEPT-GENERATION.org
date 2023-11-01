@@ -18,6 +18,9 @@ List of all function identified:
 ** 4.3 MORPHOLOGICAL CHART
 |Serial no|Subfunctions|MEAN 1|MEAN 2|MEAN3|MEAN4|
 |1|Shape of the dispenser|[[<a href="https://ibb.co/9y0Svxk"><img src="https://i.ibb.co/bNVD34M/shape-1.jpg" alt="shape-1" border="0"></a>]]|[[<a href="https://ibb.co/hFXsDq4"><img src="https://i.ibb.co/Jjxn5hG/shape-2.jpg" alt="shape-2" border="0"></a>]]|[[<a href="https://ibb.co/BVYTNPB"><img src="https://i.ibb.co/qM2m5np/shape-3.jpg" alt="shape-3" border="0"></a>]]|[[<a href="https://ibb.co/q5h86f5"><img src="https://i.ibb.co/ws8qtXs/shape-4.jpg" alt="shape-4" border="0"></a>]]
+|2|Sensor unit|[[<a href="https://ibb.co/zSLmNbn"><img src="https://i.ibb.co/RCMg7Pv/sensor-1.jpg" alt="sensor-1" border="0"></a>]]|[[<a href="https://ibb.co/tMgPLnF"><img src="https://i.ibb.co/Gvy3HGN/sensor-2.jpg" alt="sensor-2" border="0"></a>]]|[[<a href="https://ibb.co/yQf0fhf"><img src="https://i.ibb.co/sVmjm5m/sensor-3.jpg" alt="sensor-3" border="0"></a>]]|[[<a href="https://ibb.co/gyNFTff"><img src="https://i.ibb.co/5Tmx8SS/sensor-4.jpg" alt="sensor-4" border="0"></a>]]|
+|3|Time specification|[[<a href="https://ibb.co/8rLhKcS"><img src="https://i.ibb.co/x1t4CHR/time-1.jpg" alt="time-1" border="0"></a>]]|[[<a href="https://ibb.co/qYGxq7B"><img src="https://i.ibb.co/MkT9wZn/time-2.jpg" alt="time-2" border="0"></a>]]|
+|4|
 
 
 
