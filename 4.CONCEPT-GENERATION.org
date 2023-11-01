@@ -23,11 +23,14 @@ List of all function identified:
 |4|
 
 ** 4.4 GENERATED CONCEPTS
-1)[[<a href="https://ibb.co/hcysK44"><img src="https://i.ibb.co/427WjXX/design-1.jpg" alt="design-1" border="0"></a>]]
+** DESIGN 1
+[[<a href="https://ibb.co/hcysK44"><img src="https://i.ibb.co/427WjXX/design-1.jpg" alt="design-1" border="0"></a>]]
 
-2)[[<a href="https://ibb.co/80L422S"><img src="https://i.ibb.co/bPMRLL8/concept-3.jpg" alt="concept-3" border="0"></a>]]
+** DESIGN 2
+[[<a href="https://ibb.co/80L422S"><img src="https://i.ibb.co/bPMRLL8/concept-3.jpg" alt="concept-3" border="0"></a>]]
 
+** DESIGN 3
+[[<a href="https://ibb.co/LxVR5sB"><img src="https://i.ibb.co/c643LsR/CONCEPT-2.jpg" alt="CONCEPT-2" border="0"></a>]]
 
-3)[[<a href="https://ibb.co/LxVR5sB"><img src="https://i.ibb.co/c643LsR/CONCEPT-2.jpg" alt="CONCEPT-2" border="0"></a>]]
-
-4)[[<a href="https://ibb.co/KX7QpvM"><img src="https://i.ibb.co/W6Fd4Jb/concept-4-com.jpg" alt="concept-4-com" border="0"></a>]]
+** DESIGN 4
+[[<a href="https://ibb.co/KX7QpvM"><img src="https://i.ibb.co/W6Fd4Jb/concept-4-com.jpg" alt="concept-4-com" border="0"></a>]]
