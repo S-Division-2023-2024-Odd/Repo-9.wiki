@@ -10,33 +10,33 @@
 ** 5.1 PUGH CHART
 |Design|Weights|Design 1|Design 2|Design 3|Design 4|
 |------|-------|--------|--------|--------|--------|
-|Weight of machine|4|  - |  ++  |Datum|  +|
-|Hyigenic|5| ++ | -  |Datum|   +|
+|Weight of machine|4|  - |  +  |Datum| + +|
+|Hyigenic|5| + | -  |Datum|   +|
 |Semi automatic|6|  +  |  +   |Datum|    -|  
-|user friendly|5|   - | +   |Datum|    ++|                    
-|Portable|7|   - |   +   |Datum|    ++|
-|Cost|5|   + |   --  |Datum|    +|
+|user friendly|5|   + | 0  |Datum|   0|                    
+|Portable|7|   + |   0   |Datum|+    |
+|Cost|5|   + |   +  |Datum|    0|
 |Durability|7| ++ |  +  |Datum|  --|
-|Score(+)|       | 34 |   31 |  0 | 36|
-|Score(-)|       |   15 |  15 |  0|    19|                           
-|Total|          | 19 |   16 |  0 |   17|
+|Score(+)|       | 42 |   17|  0 | 20|
+|Score(-)|       |   -4 |  -5 |  0|    -13|                           
+|Total|          | 38 |  12 |  0 |   7|
 ** 5.2 JUSTIFICATION FOR GIVEN SCORE
 |Design no|Objectives|Score Allocated|Justifications for the score|
 |---------|----------|---------------|----------------------------|
 |1|Weight of machine|-  |It is less than datum|
-| |Hygienic| ++| It is more hygienic than datum|
+| |Hygienic| +| It is more hygienic than datum|
 | |Semi automatic| + |It is  automatic than datum|                    
-| |User friendly|-|It is less than datum|
-| |Portable| -|It is less  portable than datum|
+| |User friendly|+|It is more than datum|
+| |Portable| +|It is more portable than the datum |
 | |Cost| +| It is more costly than datum|
 | |Durability|++| It is more durable than datum|
 
-|2|weight of machine| ++| It is more sensible than datum|
+|2|weight of machine| +| It is more than datum|
 | |Hygienic|- |   It is less hygienic than datum|
 | |Semi automatic|   +|  It is automatic than datum |                      
-| |user friendly|   +|  It is more user friendly than datum|
-| |Portable| +|It is more portable than datum|                        
-| |Cost|   -- |  It has more cost than datum|
+| |user friendly|   0| Equal to the datum |
+| |Portable| 0| Equal to the datum|                        
+| |Cost|   + |  It has more cost than datum|
 | |Durability|    + | It has same durability as of datum|
 
 |3|Weight of machine|  Datum|  As reference|
@@ -47,13 +47,13 @@
 |  |Cost|    Datum|  As reference|
 | |Durability|  Datum| As reference|
 
-|4|Weight of machine|   + |It is more sensible than datum|
+|4|Weight of machine|  + + |It is more than datum|
 |  |Hygienic| + |  It is hygienic than datum|
 | |Semi automatic|  - | It is less automatic than datum|
-|  |user friendly| ++|  It is more user friendly than datum|
-|  |Portable| ++|  It is more portable than datum|
-|  |Cost|   +  | It has a cost same as datum|
-|  |Durability|  -- |    It has less durability than datum|
+|  |user friendly| 0| Equal to the datum |
+|  |Portable| +|  It is more portable than datum|
+|  |Cost|   0 | It has a cost same as datum|
+|  |Durability|  - |    It has less durability than datum|
 
 
 ** 5.3 SELECTED CONCEPT- MEDICINE DISPENSER
