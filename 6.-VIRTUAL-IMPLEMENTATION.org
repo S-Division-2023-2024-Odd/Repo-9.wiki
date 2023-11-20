@@ -54,6 +54,7 @@
 
 |SI no|Sub system | Parts names|Description|Quantity|Fabrication process if required|
 |-----|-----------|------------|-----------|--------|-------------------------------|
+|1| Dispensing unit|Micro servo motor - SG 90|
 
 |SI no|Sub system | Parts names|Description|Quantity|Fabrication process if required|
 |-----|-----------|------------|-----------|--------|-------------------------------|
