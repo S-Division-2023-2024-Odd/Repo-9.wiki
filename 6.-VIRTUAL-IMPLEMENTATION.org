@@ -1,4 +1,4 @@
-* 2D Diagrams: 
+*6.1. 2D Diagrams: 
 ** FRONT VIEW
 [[<a href="https://ibb.co/LCsTB9Z"><img src="https://i.ibb.co/D7jBmwR/front-view.jpg" alt="front-view" border="0"></a>]]
 **  SIDE VIEW
@@ -13,17 +13,53 @@
 [[<a href="https://ibb.co/Q9j9Jkx"><img src="https://i.ibb.co/b1R16FG/top-view.jpg" alt="top-view" border="0"></a>]]
 
 
-* 3D diagrams:
+*6.2.3D diagrams:
 ** FRONT VIEW
 [[<a href="https://imgbb.com/"><img src="https://i.ibb.co/jRP6kL8/3d.jpg" alt="3d" border="0"></a>]]
-** BACK VIEW
-[[<a href="https://imgbb.com/"><img src="https://i.ibb.co/R22t042/BACK-VIEW-4.png" alt="BACK-VIEW-4" border="0"></a>]]
-
-* Circuit diagrams
+** RIGHT SIDE VIEW
+[[<a href="https://imgbb.com/"><img src="https://i.ibb.co/S6bJNCB/ffff.png" alt="ffff" border="0"></a>]]
+*6.3. Circuit diagrams:
+** INPUT UNIT
 **  INDICATION UNIT
-
 [[<a href="https://ibb.co/YkX8Y8T"><img src="https://i.ibb.co/k8J0k06/INDICATION-UNIT.png" alt="INDICATION-UNIT" border="0"></a>]]
-**  INPUT UNIT
+** ALERTING UNIT
+** DISPENSING UNIT
+** OVER ALL CIRCUIT UNIT:
+[[<a href="https://ibb.co/zZMwwpT"><img src="https://i.ibb.co/CQcFFg3/overall-circuit.png" alt="overall-circuit" border="0"></a>]]
+*6.4.Flow Charts:
+* OVERALL FLOWCHART:
+*oVERALL BILL OF MATERALS:
+|SI no|Sub system | Parts names|Description|Quantity|Fabrication process if required|
+|-----|-----------|------------|-----------|--------|-------------------------------|
+|1|Input unit|Keypad|-|1|-|
+|2|  |IR sensor|Obstacle avoidance sensor|1|-|
+|3| |Jumper wires|Male to male,male to female,female to female|1 pack |-|
+|4| | Aurdino mega 2560| AT2560|1|-|
+|5|  |Bread board|170mm*63mm*10mm|1|-|
 
-[[<a href="https://ibb.co/mS72nDX"><img src="https://i.ibb.co/zNwB3n7/INDICATION-UNIT.jpg" alt="INDICATION-UNIT" border="0"></a>]]
+|SI no|Sub system | Parts names|Description|Quantity|Fabrication process if required|
+|-----|-----------|------------|-----------|--------|-------------------------------|
+|1| Indication unit|LED|5 mm(REd AND GREEN)|1 each |-|
+|2| |Resistor|100 ohm|2|-|
+|3| | Bread board|170mm*63mm*10mm|1|-|
+|4| |Aurdino mega 2560| AT2560|1|-|
+|5| |Jumper wires|Male to male,male to female,female to female|1 pack |-|
+
+|SI no|Sub system | Parts names|Description|Quantity|Fabrication process if required|
+|-----|-----------|------------|-----------|--------|-------------------------------|
+
+|SI no|Sub system | Parts names|Description|Quantity|Fabrication process if required|
+|-----|-----------|------------|-----------|--------|-------------------------------|
+
+** Assembly
+
+* 6.6.Mechanism  and resourse specification:
+Peaucellier Mechanism
+Crank Slider Mechanism
+
+
+
+
+
+
 
