@@ -18,12 +18,16 @@
 [[<a href="https://imgbb.com/"><img src="https://i.ibb.co/jRP6kL8/3d.jpg" alt="3d" border="0"></a>]]
 ** RIGHT SIDE VIEW
 [[<a href="https://imgbb.com/"><img src="https://i.ibb.co/S6bJNCB/ffff.png" alt="ffff" border="0"></a>]]
+** BACK VIEW
+[[<a href="https://imgbb.com/"><img src="https://i.ibb.co/R22t042/BACK-VIEW-4.png" alt="BACK-VIEW-4" border="0"></a>]]
 * 6.3. Circuit diagrams:
 ** INPUT UNIT
+[[<a href="https://ibb.co/mS72nDX"><img src="https://i.ibb.co/zNwB3n7/INDICATION-UNIT.jpg" alt="INPUT-UNIT" border="0"></a>]]
 **  INDICATION UNIT
 [[<a href="https://ibb.co/YkX8Y8T"><img src="https://i.ibb.co/k8J0k06/INDICATION-UNIT.png" alt="INDICATION-UNIT" border="0"></a>]]
 ** ALERTING UNIT
 ** DISPENSING UNIT
+[[<a href="https://ibb.co/n87nBxd"><img src="https://i.ibb.co/Kz2LDT4/DISPENSE-5.png" alt="DISPENSE-5" border="0"></a>]]
 ** OVER ALL CIRCUIT UNIT:
 [[<a href="https://ibb.co/zZMwwpT"><img src="https://i.ibb.co/CQcFFg3/overall-circuit.png" alt="overall-circuit" border="0"></a>]]
 * 6.4.Flow Charts:
