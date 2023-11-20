@@ -1,8 +1,7 @@
-2D Diagrams: 
+* 2D Diagrams: 
+** FRONT VIEW
 
 **  SIDE VIEW
 [[<a href="https://ibb.co/m5dct2W"><img src="https://i.ibb.co/m5dct2W/topview.jpg" alt="topview" border="0"></a>]]
-**  BASE VIEW
+**  BASE
 [[<a href="https://ibb.co/FwkPmvv"><img src="https://i.ibb.co/FwkPmvv/BASE.jpg" alt="BASE" border="0"></a>]]
-**  TOP VIEW
-[[<a href="https://ibb.co/Q9j9Jkx"><img src="https://i.ibb.co/Q9j9Jkx/top-view.jpg" alt="top-view" border="0"></a>]]
