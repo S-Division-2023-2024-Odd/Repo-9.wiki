@@ -4,9 +4,9 @@
 **  SIDE VIEW
 [[<a href="https://ibb.co/m5dct2W"><img src="https://i.ibb.co/m5dct2W/topview.jpg" alt="topview" border="0"></a>]]
 **  BASE
-[[<a href="https://ibb.co/KqKg8M8"><img src="https://i.ibb.co/vPXWM7M/yyyyy.jpg" alt="yyyyy" border="0"></a>]]
+[[<a href="https://ibb.co/FwkPmvv"><img src="https://i.ibb.co/FwkPmvv/BASE.jpg" alt="BASE" border="0"></a>]]
 ** SIDE VIEW
-[[<a href="https://ibb.co/BCN7Wht"><img src="https://i.ibb.co/4VdDvb7/oo.jpg" alt="oo" border="0"></a>]]
+[[<a href="https://ibb.co/3rbzwMD"><img src="https://i.ibb.co/QbVdZC2/LEFT-SIDE-VIEW.jpg" alt="LEFT-SIDE-VIEW" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'/a><br />]]
 ** BACK VIEW
 [[<a href="https://ibb.co/txBgLbN"><img src="https://i.ibb.co/hZsbYKn/yyy.jpg" alt="yyy" border="0"></a>]]
 ** TOP VIEW
@@ -16,5 +16,10 @@
 * 3D diagrams:
 ** FRONT VIEW
 [[<a href="https://imgbb.com/"><img src="https://i.ibb.co/jRP6kL8/3d.jpg" alt="3d" border="0"></a>]]
-** Right side view
-[[<a href="https://imgbb.com/"><img src="https://i.ibb.co/cX4Vg3w/rrrr.jpg" alt="rrrr" border="0"></a>]]
+
+
+* Circuit diagrams
+**  INDICATION UNIT
+
+[[<a href="https://ibb.co/YkX8Y8T"><img src="https://i.ibb.co/k8J0k06/INDICATION-UNIT.png" alt="INDICATION-UNIT" border="0"></a>]]
+
