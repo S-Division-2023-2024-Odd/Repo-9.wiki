@@ -16,7 +16,8 @@
 * 3D diagrams:
 ** FRONT VIEW
 [[<a href="https://imgbb.com/"><img src="https://i.ibb.co/jRP6kL8/3d.jpg" alt="3d" border="0"></a>]]
-
+** BACK VIEW
+[[<a href="https://imgbb.com/"><img src="https://i.ibb.co/R22t042/BACK-VIEW-4.png" alt="BACK-VIEW-4" border="0"></a>]]
 
 * Circuit diagrams
 **  INDICATION UNIT
