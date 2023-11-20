@@ -53,7 +53,7 @@
 
 ** Assembly
 
-* 6.6.Mechanism  and resourse specification:
+* 6.5.Mechanism  and resourse specification:
 Peaucellier Mechanism
 Crank Slider Mechanism
 
