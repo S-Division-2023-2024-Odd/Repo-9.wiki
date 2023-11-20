@@ -13,12 +13,12 @@
 [[<a href="https://ibb.co/Q9j9Jkx"><img src="https://i.ibb.co/b1R16FG/top-view.jpg" alt="top-view" border="0"></a>]]
 
 
-*6.2.3D diagrams:
+* 6.2.3D diagrams:
 ** FRONT VIEW
 [[<a href="https://imgbb.com/"><img src="https://i.ibb.co/jRP6kL8/3d.jpg" alt="3d" border="0"></a>]]
 ** RIGHT SIDE VIEW
 [[<a href="https://imgbb.com/"><img src="https://i.ibb.co/S6bJNCB/ffff.png" alt="ffff" border="0"></a>]]
-*6.3. Circuit diagrams:
+* 6.3. Circuit diagrams:
 ** INPUT UNIT
 **  INDICATION UNIT
 [[<a href="https://ibb.co/YkX8Y8T"><img src="https://i.ibb.co/k8J0k06/INDICATION-UNIT.png" alt="INDICATION-UNIT" border="0"></a>]]
@@ -26,7 +26,7 @@
 ** DISPENSING UNIT
 ** OVER ALL CIRCUIT UNIT:
 [[<a href="https://ibb.co/zZMwwpT"><img src="https://i.ibb.co/CQcFFg3/overall-circuit.png" alt="overall-circuit" border="0"></a>]]
-*6.4.Flow Charts:
+* 6.4.Flow Charts:
 * OVERALL FLOWCHART:
 *oVERALL BILL OF MATERALS:
 |SI no|Sub system | Parts names|Description|Quantity|Fabrication process if required|
