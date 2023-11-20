@@ -1,4 +1,4 @@
-*6.1. 2D Diagrams: 
+* 6.1. 2D Diagrams: 
 ** FRONT VIEW
 [[<a href="https://ibb.co/LCsTB9Z"><img src="https://i.ibb.co/D7jBmwR/front-view.jpg" alt="front-view" border="0"></a>]]
 **  SIDE VIEW
