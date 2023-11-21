@@ -2,9 +2,9 @@
 ** FRONT VIEW
 [[<a href="https://ibb.co/LCsTB9Z"><img src="https://i.ibb.co/D7jBmwR/front-view.jpg" alt="front-view" border="0"></a>]]
 **  SIDE VIEW
-[[<a href="https://ibb.co/m5dct2W"><img src="https://i.ibb.co/m5dct2W/topview.jpg" alt="topview" border="0"></a>]]
+[[<a href="https://ibb.co/52Q6fbs"><img src="https://i.ibb.co/d7Nrz8k/rside.jpg" alt="rside" border="0"></a>]]
 **  BASE
-[[<a href="https://ibb.co/FwkPmvv"><img src="https://i.ibb.co/FwkPmvv/BASE.jpg" alt="BASE" border="0"></a>]]
+[[<a href="https://ibb.co/mchCHgP"><img src="https://i.ibb.co/3CSy0QP/base2.jpg" alt="base2" border="0"></a>]]
 ** SIDE VIEW
 [[<a href="https://ibb.co/3rbzwMD"><img src="https://i.ibb.co/QbVdZC2/LEFT-SIDE-VIEW.jpg" alt="LEFT-SIDE-VIEW" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'/a><br />]]
 ** BACK VIEW
@@ -29,6 +29,7 @@
 **  INDICATION UNIT
 [[<a href="https://ibb.co/YkX8Y8T"><img src="https://i.ibb.co/k8J0k06/INDICATION-UNIT.png" alt="INDICATION-UNIT" border="0"></a>]]
 ** ALERTING UNIT
+[[<a href="https://imgbb.com/"><img src="https://i.ibb.co/LrTY49j/alertingunit.jpg" alt="alertingunit" border="0"></a>]]
 ** DISPENSING UNIT
 [[<a href="https://ibb.co/n87nBxd"><img src="https://i.ibb.co/Kz2LDT4/DISPENSE-5.png" alt="DISPENSE-5" border="0"></a>]]
 ** OVER ALL CIRCUIT UNIT:
