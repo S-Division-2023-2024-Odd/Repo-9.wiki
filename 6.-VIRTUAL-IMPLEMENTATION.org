@@ -33,7 +33,9 @@
 ** ALERTING UNIT
 [[<a href="https://imgbb.com/"><img src="https://i.ibb.co/LrTY49j/alertingunit.jpg" alt="alertingunit" border="0"></a>]]
 ** DISPENSING UNIT
-[[<a href="https://ibb.co/n87nBxd"><img src="https://i.ibb.co/Kz2LDT4/DISPENSE-5.png" alt="DISPENSE-5" border="0"></a>]]
+
+** STARTER UNIT
+[[<a href="https://ibb.co/L8Td1yL"><img src="https://i.ibb.co/XbnxtPh/starter-unit.png" alt="starter-unit" border="0"></a>]]
 ** OVER ALL CIRCUIT UNIT:
 [[<a href="https://ibb.co/zZMwwpT"><img src="https://i.ibb.co/CQcFFg3/overall-circuit.png" alt="overall-circuit" border="0"></a>]]
 * 6.4.Flow Charts:
