@@ -35,7 +35,7 @@
 [[<a href="https://ibb.co/zZMwwpT"><img src="https://i.ibb.co/CQcFFg3/overall-circuit.png" alt="overall-circuit" border="0"></a>]]
 * 6.4.Flow Charts:
 * OVERALL FLOWCHART:
-*oVERALL BILL OF MATERALS:
+* OVERALL BILL OF MATERALS:
 |SI no|Sub system | Parts names|Description|Quantity|Fabrication process if required|
 |-----|-----------|------------|-----------|--------|-------------------------------|
 |1|Input unit|Keypad|-|1|-|
