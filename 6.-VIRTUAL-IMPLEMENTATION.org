@@ -68,6 +68,7 @@
 * 6.5.Mechanism  and resourse specification:
 Peaucellier Mechanism 
 . 
+
 Crank Slider Mechanism
 
 
