@@ -14,6 +14,8 @@
 
 
 * 6.2.3D diagrams:
+* BASE
+[[<a href="https://ibb.co/Wcw6chH"><img src="https://i.ibb.co/8jp0jCm/base.png" alt="base" border="0"></a>]]
 ** FRONT VIEW
 [[<a href="https://imgbb.com/"><img src="https://i.ibb.co/jRP6kL8/3d.jpg" alt="3d" border="0"></a>]]
 ** RIGHT SIDE VIEW
