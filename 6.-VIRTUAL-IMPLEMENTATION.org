@@ -1,16 +1,16 @@
 * 6.1. 2D Diagrams: 
 ** FRONT VIEW
-[[<a href="https://ibb.co/LCsTB9Z"><img src="https://i.ibb.co/D7jBmwR/front-view.jpg" alt="front-view" border="0"></a>]]
-**  SIDE VIEW
-[[<a href="https://ibb.co/52Q6fbs"><img src="https://i.ibb.co/d7Nrz8k/rside.jpg" alt="rside" border="0"></a>]]
+[[<a href="https://ibb.co/QJVr2Db"><img src="https://i.ibb.co/YNSpz0R/hhh.jpg" alt="hhh" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>ww google images</a><br />]]
+** RIGHT  SIDE VIEW
+[[<a href="https://ibb.co/m9CHMyf"><img src="https://i.ibb.co/QPF61Hy/llll.jpg" alt="llll" border="0"></a>]]
 **  BASE
-[[<a href="https://ibb.co/mchCHgP"><img src="https://i.ibb.co/3CSy0QP/base2.jpg" alt="base2" border="0"></a>]]
-** SIDE VIEW
-[[<a href="https://ibb.co/3rbzwMD"><img src="https://i.ibb.co/QbVdZC2/LEFT-SIDE-VIEW.jpg" alt="LEFT-SIDE-VIEW" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'/a><br />]]
+[[<a href="https://ibb.co/nkw2M7c"><img src="https://i.ibb.co/ZTfszB8/kkk.jpg" alt="kkk" border="0"></a>]]
+** LEFT SIDE VIEW
+[[<a href="https://ibb.co/DbC6P0Y"><img src="https://i.ibb.co/z5RLWqF/uu.jpg" alt="uu" border="0"></a>]]
 ** BACK VIEW
-[[<a href="https://ibb.co/txBgLbN"><img src="https://i.ibb.co/hZsbYKn/yyy.jpg" alt="yyy" border="0"></a>]]
+[[<a href="https://ibb.co/NtNmzQ6"><img src="https://i.ibb.co/pbKRpGv/LLLLLLLL.jpg" alt="LLLLLLLL" border="0"></a>]]
 ** TOP VIEW
-[[<a href="https://ibb.co/Q9j9Jkx"><img src="https://i.ibb.co/b1R16FG/top-view.jpg" alt="top-view" border="0"></a>]]
+[[<a href="https://ibb.co/JBP25jP"><img src="https://i.ibb.co/2nBPg3B/FFFF.jpg" alt="FFFF" border="0"></a>]]
 
 
 * 6.2.3D diagrams:
@@ -78,10 +78,10 @@
 ** Assembly
 
 * 6.5.Mechanism  and resourse specification:
-Peaucellier Mechanism 
+* Peaucellier Mechanism 
 . 
 
-Crank Slider Mechanism
+ * Crank Slider Mechanism
 
 
 
