@@ -1,6 +1,6 @@
 * 6.1. 2D Diagrams: 
 ** FRONT VIEW
-[[<a href="https://ibb.co/QJVr2Db"><img src="https://i.ibb.co/YNSpz0R/hhh.jpg" alt="hhh" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>ww google images</a><br />]]
+[[<a href="https://ibb.co/QJVr2Db"><img src="https://i.ibb.co/YNSpz0R/hhh.jpg" alt="hhh" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>ww </a><br />]]
 ** RIGHT  SIDE VIEW
 [[<a href="https://ibb.co/m9CHMyf"><img src="https://i.ibb.co/QPF61Hy/llll.jpg" alt="llll" border="0"></a>]]
 **  BASE
