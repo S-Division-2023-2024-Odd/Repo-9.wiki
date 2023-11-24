@@ -37,7 +37,7 @@
 
 * 6.3. Circuit diagrams:
 ** INPUT UNIT
-[[<a href="https://ibb.co/mS72nDX"><img src="https://i.ibb.co/zNwB3n7/INDICATION-UNIT.jpg" alt="INPUT-UNIT" border="0"></a>]]
+[[<a href="https://ibb.co/864JgGV"><img src="https://i.ibb.co/MM5bkKL/C1-3.png" alt="C1-3" border="0"></a>]]
 **  INDICATION UNIT
 [[<a href="https://ibb.co/YkX8Y8T"><img src="https://i.ibb.co/k8J0k06/INDICATION-UNIT.png" alt="INDICATION-UNIT" border="0"></a>]]
 ** ALERTING UNIT
