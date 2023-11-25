@@ -76,8 +76,6 @@
 |4| |Aurdino mega 2560| AT2560|1|-|
 |5| |Reservoir|Acrylic sheet|30*30*30|laser cutting and bending|
 |6| |Container|foam sheet|10*10*10|laser cutting and bending|
-
-
 |SI no|Sub system | Parts names|Description|Quantity|Fabrication process if required|
 |-----|-----------|------------|-----------|--------|-------------------------------|
 |1| Dispensing unit|servo motor-SG90|-|1|-|
@@ -95,14 +93,45 @@
 * 6.5.Mechanism  and resourse specification:
 * Peaucellier Mechanism 
 [[<a href="https://ibb.co/v12ccZt"><img src="https://i.ibb.co/Y2vNNpr/PEAUCEILLAR-7.jpg" alt="PEAUCEILLAR-7" border="0"></a>]]
-1] Peaucellier mechanism is special type planar  linkage mechanism .
-2] It is planar linkage capable of converting rotatory motion into perfect straight line motion.
-3] It helps in dispensing of tablet by opening and closing mechanism.
-4] Important in development of the steam engine.
-. 
+
+
+   1] Peaucellier mechanism is special type planar  linkage mechanism .
+                                                                                                                                                          
+   2] It is planar linkage capable of converting rotatory motion into perfect straight line motion.
+                                                                                                                                                     
+   3] Peaucellier mechanism in medicine dispenser works like opening and closing mechanism for dispensing of tablets.
+                                                                                                                                                      
+   4] Important in development of the steam engine.
+
+   5] It is attached to maximum one compartment.
+
+   6] It can be used in controlled dispensing machinery due to its straight line motion.
+
+   7] Motor is used drive peaucellier mechanism with IR sensor for precise movement.
+
+
+ 
+
 * Rack and pinion
 [[<a href="https://ibb.co/c8StQcY"><img src="https://i.ibb.co/T0xRtBW/RACK-AND-PINOIN.jpg" alt="RACK-AND-PINOIN" border="0"></a>]]
- 
+
+
+1] Rack and pinion mechanism is used to convert circular motion into linear motion.
+                                                                                                                                                     
+2] Circular part is pinion and linear part is rack.
+                                                                                                                                                     3] The rack is a long, straight bar with teeth on one side, while the pinion gear is a small wheel with corresponding teeth.
+                                                                                                                                                     
+4] It is the best mechanism for dispenser machine . It is attached to maximum three compartments.                                                                                                       
+                                                                                                                                                     
+5] Motor is used to drive rack and pinion mechanism with IR sensor for dispensing of tablet.
+
+6] The gear system enables precise and controlled movement in robotic arms, enhancing their functionality and versatility.
+
+7] Conversion of the steering wheel's rotational motion into the linear motion needed for the vehicle's wheels to turn.
+                                                                                                                                              
+8] Reduction of gears, which makes it easier for the steering wheel to turn the wheels.
+
+9] A rack and pinion are commonly found in the steering mechanism of cars or other wheeled, steered vehicles.
  
 
 
