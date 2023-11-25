@@ -53,11 +53,12 @@
 |SI no|Sub system | Parts names|Description|Quantity|Fabrication process if required|
 |-----|-----------|------------|-----------|--------|-------------------------------|
 |1|Input unit|Keypad|-|1|-|
-|2|  |LCD display|-|1|-|
+|2| |LCD display|-|1|-|
 |3| |Jumper wires|Male to male,male to female,female to female|1 pack |-|
 |4| | Aurdino mega 2560| AT2560|1|-|
 |5|  |Bread board|170mm*63mm*10mm|1|-|
-
+|6| |Reservoir|Acrylic sheet|30*30*30|3|laser cutting and bending|
+|7| |Container|foam sheet|10*10*10|4|laser cutting and bending|
 |SI no|Sub system | Parts names|Description|Quantity|Fabrication process if required|
 |-----|-----------|------------|-----------|--------|-------------------------------|
 |1| Indication unit|LED|5 mm(REd AND GREEN)|1 each |-|
@@ -65,14 +66,16 @@
 |3| | Bread board|170mm*63mm*10mm|1|-|
 |4| |Aurdino mega 2560| AT2560|1|-|
 |5| |Jumper wires|Male to male,male to female,female to female|1 pack |-|
-
+|6| |Reservoir|Acrylic sheet|30*30*30|3|laser cutting and bending|
+|7| |Container|foam sheet|10*10*10|4|laser cutting and bending|
 |SI no|Sub system | Parts names|Description|Quantity|Fabrication process if required|
 |-----|-----------|------------|-----------|--------|-------------------------------|
 |1| Alerting unit|Buzzer|electronic signaling device that produces a buzzing or beeping|1|-|
 |2| |Bread board|170mm*63mm*10mm|1|-|
 |3| |Jumper wires|Male to male,male to female,female to female|1 pack |-|
 |4| |Aurdino mega 2560| AT2560|1|-|
-
+|5| |Reservoir|Acrylic sheet|30*30*30|3|laser cutting and bending|
+|6| |Container|foam sheet|10*10*10|4|laser cutting and bending|
 
 
 |SI no|Sub system | Parts names|Description|Quantity|Fabrication process if required|
@@ -84,6 +87,8 @@
 |5| |Bread board|170mm*63mm*10mm|1|-|
 |6| |Jumper wires|Male to male,male to female,female to female|1 pack|-|
 |7| |Aurdino mega 2560| AT2560|1|-|
+|8| |Reservoir|Acrylic sheet|30*30*30|3|laser cutting and bending|
+|9| |Container|foam sheet|10*10*10|4|laser cutting and bending|
 
 ** Assembly
 [[<a href="https://ibb.co/XF7CfnL"><img src="https://i.ibb.co/r5xwKB0/assembly-final.png" alt="assembly-final" border="0"></a>]]
