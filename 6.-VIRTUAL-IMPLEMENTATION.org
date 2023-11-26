@@ -95,9 +95,6 @@
 * 6.5.Mechanism  and resourse specification:
 * Peaucellier Mechanism 
 [[<a href="https://ibb.co/qND883x"><img src="https://i.ibb.co/HtKyyfX/Peaucellier-Mechanism.gif" alt="Peaucellier-Mechanism" border="0"></a>]]
-* Quick return
-[[<a href="https://ibb.co/r7XGJZt"><img src="https://i.ibb.co/M2JDLRh/Quick-Return.gif" alt="Quick-Return" border="0"></a>]]
-
 
    1] Peaucellier mechanism is special type planar  linkage mechanism .
                                                                                                                                                           
