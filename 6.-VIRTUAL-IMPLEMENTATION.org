@@ -48,8 +48,10 @@
 ** OVER ALL CIRCUIT UNIT:
 [[<a href="https://ibb.co/9ZFGvrF"><img src="https://i.ibb.co/FHSnWDS/over-all.png" alt="over-all" border="0"></a>]]
 * 6.4.Flow Charts:
-** Input unit
-[[<a href="https://imgbb.com/"><img src="https://i.ibb.co/HpzzwJ7/FLOW-CHART-INDICATION.png" alt="FLOW-CHART-INDICATION" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>lonely pictures</a><br />]]
+** INPUT UNIT
+[[<a href="https://imgbb.com/"><img src="https://i.ibb.co/HpzzwJ7/FLOW-CHART-INDICATION.png" alt="FLOW-CHART-INDICATION" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'></a><br />]]
+** OVER ALL FLOW CHART
+[[<a href="https://ibb.co/FXNfVk3"><img src="https://i.ibb.co/f9BKvVF/FLOW-CHART.png" alt="FLOW-CHART" border="0"></a>]]
 * OVERALL FLOWCHART:
 * OVERALL BILL OF MATERALS:
 |SI no|Sub system | Parts names|Description|Quantity|Fabrication process if required|
