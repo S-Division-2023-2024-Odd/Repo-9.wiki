@@ -96,6 +96,8 @@
 
 ** Assembly
 [[<a href="https://ibb.co/XF7CfnL"><img src="https://i.ibb.co/r5xwKB0/assembly-final.png" alt="assembly-final" border="0"></a>]]
+** Peaucelliar mechanism assembly
+[[<a href="https://ibb.co/Hg3sQYt"><img src="https://i.ibb.co/Jkg4P2v/mechanism-1.png" alt="mechanism-1" border="0"></a>]]
 * 6.5.Mechanism  and resourse specification:
 * Peaucellier Mechanism 
 [[<a href="https://ibb.co/qND883x"><img src="https://i.ibb.co/HtKyyfX/Peaucellier-Mechanism.gif" alt="Peaucellier-Mechanism" border="0"></a>]]
