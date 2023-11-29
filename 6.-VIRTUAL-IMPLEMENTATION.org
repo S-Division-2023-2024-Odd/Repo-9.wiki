@@ -101,7 +101,9 @@
 ** Assembly
 [[<a href="https://ibb.co/XF7CfnL"><img src="https://i.ibb.co/r5xwKB0/assembly-final.png" alt="assembly-final" border="0"></a>]]
 ** Peaucelliar mechanism assembly
-[[<a href="https://ibb.co/Hg3sQYt"><img src="https://i.ibb.co/Jkg4P2v/mechanism-1.png" alt="mechanism-1" border="0"></a>]]
+[[<a href="https://ibb.co/1GBjtZf"><img src="https://i.ibb.co/fdZLzMY/mechanism-44.png" alt="mechanism-44" border="0"></a>]]
+** Rack and pinion mechanism assembly
+[[<a href="https://ibb.co/LYDwDgG"><img src="https://i.ibb.co/2W020Mb/Screenshot-2023-11-28-214332.png" alt="Screenshot-2023-11-28-214332" border="0"></a>]]
 * 6.5.Mechanism  and resourse specification:
 * Peaucellier Mechanism 
 [[<a href="https://ibb.co/qND883x"><img src="https://i.ibb.co/HtKyyfX/Peaucellier-Mechanism.gif" alt="Peaucellier-Mechanism" border="0"></a>]]
@@ -125,7 +127,6 @@
 
 * Rack and pinion
 [[<a href="https://ibb.co/c8StQcY"><img src="https://i.ibb.co/T0xRtBW/RACK-AND-PINOIN.jpg" alt="RACK-AND-PINOIN" border="0"></a>]]
-[[<a href="https://ibb.co/LYDwDgG"><img src="https://i.ibb.co/2W020Mb/Screenshot-2023-11-28-214332.png" alt="Screenshot-2023-11-28-214332" border="0"></a>]]
 
 
 1] Rack and pinion mechanism is used to convert circular motion into linear motion.
