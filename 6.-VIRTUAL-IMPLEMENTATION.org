@@ -58,8 +58,7 @@
 ** DISPENSING UNIT
 [[<a href="https://ibb.co/YDG3pff"><img src="https://i.ibb.co/HNQVnGG/FLOW-CHART-DISPENSE.jpg" alt="FLOW-CHART-DISPENSE" border="0"></a>]]
 ** OVER ALL FLOW CHART
-[[<a href="https://ibb.co/FXNfVk3"><img src="https://i.ibb.co/f9BKvVF/FLOW-CHART.png" alt="FLOW-CHART" border="0"></a>]]
-* OVERALL FLOWCHART:
+[[<a href="https://ibb.co/bF3Jhcy"><img src="https://i.ibb.co/tzhXfVN/flowchart.png" alt="flowchart" border="0"></a><br /><a target='_blank' href='https://dedupelist.com/'></a><br />]]
 * OVERALL BILL OF MATERALS:
 |SI no|Sub system | Parts names|Description|Quantity|Fabrication process if required|
 |-----|-----------|------------|-----------|--------|-------------------------------|
