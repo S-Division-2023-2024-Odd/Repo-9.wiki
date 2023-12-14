@@ -148,7 +148,7 @@
  
                                                                                                                                                   
                                                                                                                                                   
-  MOTOR SELECTION 
+**6.6 MOTOR SELECTION 
                                                                                                                                                            
  Volume of acrylic sheet=0.000009m^3
                                                                                                                                                                                            
