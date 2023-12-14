@@ -149,6 +149,8 @@
                                                                                                                                                   
                                                                                                                                                   
 ** 6.6 MOTOR SELECTION 
+
+ MOTOR 1
                                                                                                                                                            
   Volume of acrylic sheet=0.000009m^3
                                                                                                                                                                                            
@@ -163,7 +165,19 @@
   Hence, selected motor is SG-90 Servo motor.
 
 
+ MOTOR 2
 
+  Volume of acrylic sheet=0.00001006m^3
+
+  Mass=0.00001006*1180=0.0118kg
+
+ Force F= u*m*g=0.0118*9.8*0.5=0.058N
+
+ Torque without safety factor=9.8Nm
+
+ Torque with safety factor=4.9*1.5=7.35Nm
+
+ Hence, selected motor is 28BYJ-48 Stepper motor.
 
 
 
