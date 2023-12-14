@@ -146,6 +146,14 @@
 
 9] A rack and pinion are commonly found in the steering mechanism of cars or other wheeled, steered vehicles.
  
+MOTOR SELECTION 
+ Volume of acrylic sheet=0.000009m^3
+ Mass=0.000009*1180=0.00106kg
+ Force F=mg=0.00106*10=0.01N
+ Torque without safety factor=f*r=6Ncm
+ Torque with safety factor=9Ncm
+ Hence, selected motor is SG-90 Servo motor.
+
 
 
 
