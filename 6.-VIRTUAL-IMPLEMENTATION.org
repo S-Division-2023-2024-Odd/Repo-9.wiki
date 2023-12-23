@@ -158,9 +158,10 @@
 
   Force F=mg=0.00106*10=0.01N
 
-  Torque without safety factor=f*r=6Ncm
+  Torque without safety factor=f*r=0.6Ncm
 
-  Torque with safety factor=9Ncm
+  Torque with safety factor=0.15Ncm
+
 
   Hence, selected motor is SG-90 Servo motor.
 
@@ -173,9 +174,9 @@
 
  Force F= u*m*g=0.0118*9.8*0.5=0.058N
 
- Torque without safety factor=9.8Nm
+ Torque without safety factor=3.48Ncm
 
- Torque with safety factor=4.9*1.5=7.35Nm
+ Torque with safety factor=0.87Ncm
 
  Hence, selected motor is 28BYJ-48 Stepper motor.
 
