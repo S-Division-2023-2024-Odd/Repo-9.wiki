@@ -158,7 +158,7 @@
 
   Force F=mg=0.00106*10=0.01N
 
-  Torque without safety factor=f*r=0.6kgcm
+  Torque without safety factor=f*r=0.06kgcm
 
   Torque with safety factor=1.5kgcm
 
@@ -174,9 +174,9 @@
 
  Force F= u*m*g=0.0118*9.8*0.5=0.058N
 
- Torque without safety factor=3.48kgcm
+ Torque without safety factor=3.48Ncm
 
- Torque with safety factor=0.87kgcm
+ Torque with safety factor=0.87Ncm
 
  Hence, selected motor is 28BYJ-48 Stepper motor.
 
