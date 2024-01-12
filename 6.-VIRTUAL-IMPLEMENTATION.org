@@ -183,9 +183,9 @@
  
 ** ADAPTER SELECTION
 
-  |Sl. No| Component |Quantity| Voltage Requirement|Current rating safety 
+  |Sl. No| Component |Quantity| Voltage Requirement| Current Requirement |  
   |1| Tower Pro Servo SG 90| 1 | 6V |
-  |2| Stepper motor 28BYJ-48| 1 | 5V |
+  |2| Stepper motor 28BYJ-48| 1 | 5V | 500mA |
 
 
 
