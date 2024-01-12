@@ -49,10 +49,12 @@
 ** OVER ALL CIRCUIT UNIT:
 [[<a href="https://ibb.co/9ZFGvrF"><img src="https://i.ibb.co/FHSnWDS/over-all.png" alt="over-all" border="0"></a>]]
 * 6.4.Flow Charts:
-** INPUT UNIT
-[[<a href="https://imgbb.com/"><img src="https://i.ibb.co/HpzzwJ7/FLOW-CHART-INDICATION.png" alt="FLOW-CHART-INDICATION" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'></a><br />]]
+** INPUT UNIT 
+[[https://ibb.co/t8LKQnB]
+
 ** INDICATION UNIT
 [[<a href="https://ibb.co/vJ4Qwd9"><img src="https://i.ibb.co/9qHV84P/flow-chart-2.jpg" alt="flow-chart-2" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'></a><br />]]
+
 ** DISPENSING UNIT
 [[<a href="https://ibb.co/YDG3pff"><img src="https://i.ibb.co/HNQVnGG/FLOW-CHART-DISPENSE.jpg" alt="FLOW-CHART-DISPENSE" border="0"></a>]]
 ** OVER ALL FLOW CHART
