@@ -80,12 +80,11 @@
 |7| |Container|foam sheet|2*2*2|laser cutting and bending|
 |SI no|Sub system | Parts names|Description|Quantity|Fabrication process if required|
 |-----|-----------|------------|-----------|--------|-------------------------------|
-|1| Alerting unit|Buzzer|electronic signaling device that produces a buzzing or beeping|1|-|
-|2| |Bread board|170mm*63mm*10mm|1|-|
-|3| |Jumper wires|Male to male,male to female,female to female|1 pack |-|
-|4| |Aurdino mega 2560| AT2560|1|-|
-|5| |Reservoir|Acrylic sheet|30*30*30|laser cutting and bending|
-|6| |Container|foam sheet|2*2*2|laser cutting and bending|
+|1| Alerting unit|Bread board|170mm*63mm*10mm|1|-|
+|2| |Jumper wires|Male to male,male to female,female to female|1 pack |-|
+|3| |Aurdino mega 2560| AT2560|1|-|
+|4| |Reservoir|Acrylic sheet|30*30*30|laser cutting and bending|
+|5| |Container|foam sheet|2*2*2|laser cutting and bending|
 |SI no|Sub system | Parts names|Description|Quantity|Fabrication process if required|
 |-----|-----------|------------|-----------|--------|-------------------------------|
 |1| Dispensing unit|servo motor-SG90|-|1|-|
@@ -151,32 +150,47 @@
 ** 6.6 MOTOR SELECTION 
 
  MOTOR 1
-                                                                                                                                                           
-  Volume of acrylic sheet=0.000009m^3
-                                                                                                                                                                                           
-  Mass=0.000009*1180=0.00106kg
+  
 
-  Force F=mg=0.00106*10=0.01N
+  Volume of rectangular material = 2[150*4*10] + 4[60*4*10] + [4*50*10] = 23600 mm3 = 0.000023 m3 = 23.6 cm3 .
+ 
 
-  Torque without safety factor=f*r=0.06kgcm
+  Volume of spherical material = 4/3*pi*(1.5)3*14 = 197.82 mm3 = 1.9782*10^-7 m3 = 0.19782 cm3 .
+  
 
-  Torque with safety factor=0.0015kgcm
+  Total volume = 23600 mm3 - 197.82 mm3 = 23402.18 mm3 = 23.40 cm3 .
+ 
 
+  Density = mass/volume .
+ 
 
-  Hence, selected motor is SG-90 Servo motor.
+ Mass = density * volume = 0.00118 kg/cm3 * 23.40 cm3 = 0.027612 kg .
+ 
+
+ Force = 0.027612 kg * 9.8 = 0.2705 N.
+ 
+
+ Torque without safety factor = F * r = 0.2705 * 6 = 1.623 kg-cm .
+ 
+
+ Torque with safety factor = F * r * 1.5 = 0.2705 * 6 * 1.5 = 2.4345 kg-cm .
+                                                                                                                                                                                                                                                                                                                                           
+  
+ Hence, selected motor is SG-90 Servo motor.
 
 
  MOTOR 2
 
-  Volume of acrylic sheet=0.00001006m^3
+ Volume of pinion = 4/3*pi*(13.43)^3 - 2*4/3*pi*(1)^3 = 2422.3 *4/3*pi - 8.3733 = 10141.36 - 8.3733 = 10.132 cm3 = 10132.98 mm3 = 0.000010 m3 .
 
-  Mass=0.00001006*1180=0.0118kg
+ Mass = density * volume = 0.00118 kg/cm3 * 10.132 cm3 = 0.0119 kg or 1180 * 0.00001 = 0.0118 kg .
 
- Force F= u*m*g=0.0118*9.8*0.5=0.058N
+ Force = u*m*g = 0.0119kg*0.5*9.8 = 0.05831 N .
 
- Torque without safety factor=3.48Ncm
+ Torque without safety factor = 0.05831 N * 6 = 0.34986 kg-cm = 3.42 N=cm .
 
- Torque with safety factor=0.87Ncm
+ Torque with safety factor = 0.05831 N * 6 * 1.5 = 0.52479 kg-cm = 5.142 N-cm .
+
 
  Hence, selected motor is 28BYJ-48 Stepper motor.
 
@@ -184,8 +198,17 @@
 ** ADAPTER SELECTION
 
   |Sl. No| Component |Quantity| Voltage Requirement| Current Requirement |  
-  |1| Tower Pro Servo SG 90| 1 | 6V |
+  |1| Tower Pro Servo SG 90| 1 | 6V | 650mA  |
   |2| Stepper motor 28BYJ-48| 1 | 5V | 500mA |
+  |Total current |                   |1150mA |
+ 
+
+  Safety factor = 1.2 .
+
+  Total current with safety factor = 1380mA .
+
+  Therefore , we require an adapter of 12V , 2A specification .
+
 
 
 
