@@ -48,7 +48,7 @@
 [[<a href="https://ibb.co/dbySG7v"><img src="https://i.ibb.co/GsjXcFD/circuit-full.png" alt="circuit-full" border="0"></a>]]
 * 6.4.Flow Charts:
 ** INPUT UNIT 
-[[https://ibb.co/t8LKQnB]
+[[<a href="https://imgbb.com/"><img src="https://i.ibb.co/bsVYzht/start-unit.jpg" alt="start-unit" border="0"></a>]]
 
 ** INDICATION UNIT
 [[<a href="https://ibb.co/vJ4Qwd9"><img src="https://i.ibb.co/9qHV84P/flow-chart-2.jpg" alt="flow-chart-2" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'></a><br />]]
@@ -56,7 +56,7 @@
 ** DISPENSING UNIT
 [[<a href="https://ibb.co/YDG3pff"><img src="https://i.ibb.co/HNQVnGG/FLOW-CHART-DISPENSE.jpg" alt="FLOW-CHART-DISPENSE" border="0"></a>]]
 ** OVER ALL FLOW CHART
-[[<a href="https://ibb.co/bF3Jhcy"><img src="https://i.ibb.co/tzhXfVN/flowchart.png" alt="flowchart" border="0"></a><br /><a target='_blank' href='https://dedupelist.com/'></a><br />]]
+[[<a href="https://ibb.co/7Gnb9R7"><img src="https://i.ibb.co/SKtJLdq/overall-flow-chart.png" alt="overall-flow-chart" border="0"></a>]]
 * OVERALL BILL OF MATERALS:
 |SI no|Sub system | Parts names|Description|Quantity|Fabrication process if required|
 |-----|-----------|------------|-----------|--------|-------------------------------|
