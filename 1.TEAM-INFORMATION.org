@@ -5,7 +5,7 @@
 |Address:|Almel,Vijaypur
 |Email:|[[01fe23bee102@kletech.ac.in][01fe23bee102@kletech.ac.in]]
 |Interest:|Sports|
-|Specialskill:|None|
+|Specialskill:|Volleyball|
 |Github:|[[http://github.com/Shailesh12112004][http://github.com/Shailesh12112004]]
 
 2
@@ -33,6 +33,6 @@
 |Address:|Raibag,Belgavi|
 |Email:|[[01fe23bee103@kletech.ac.in][01fe23bee103@kletech.ac.in]]
 |Interest:|Sports|
-|Specialskill:|Sports|
+|Specialskill:|Cricket|
 |Github:|[[http://github.com/abhishekwadeyar01][http://github.com/abhishekwadeyar01]]
 
