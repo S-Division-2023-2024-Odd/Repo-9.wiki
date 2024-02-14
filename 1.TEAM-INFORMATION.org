@@ -29,9 +29,9 @@
 
 4
 |Image:|
-|Name:|	
-|Address:|
-|Email:|
-|Interest:|
-|Specialskill:|
+|Name:|	  Abhishek Wadeyar|
+|Address:|Raibag,Belgavi|
+|Email:|[[01fe23bee103@kletech.ac.in][01fe23bee103@kletech.ac.in]]
+|Interest:|Sports|
+|Specialskill:|Sports|
 |Github:|
