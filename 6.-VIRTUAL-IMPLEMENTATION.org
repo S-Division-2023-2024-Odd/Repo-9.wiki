@@ -127,7 +127,7 @@
 1] Rack and pinion mechanism is used to convert circular motion into linear motion.
                                                                                                                                                      
 2] Circular part is pinion and linear part is rack.
-                                                                                                                                                     3] 3]The rack is a long, straight bar with teeth on one side, while the pinion gear is a small wheel with corresponding teeth.
+                                                                                                                                                     3] The rack is a long, straight bar with teeth on one side, while the pinion gear is a small wheel with corresponding teeth.
                                                                                                                                                      
 4] It is the best mechanism for dispenser machine . It is attached to maximum three compartments.                                                                                                       
                                                                                                                                                      
