@@ -106,6 +106,7 @@
    1] Peaucellier mechanism is special type planar  linkage mechanism .
                                                                                                                                                           
    2] It is planar linkage capable of converting rotatory motion into perfect straight line motion.
+
                                                                                                                                                      
    3] Peaucellier mechanism in medicine dispenser works like opening and closing mechanism for dispensing of tablets.
                                                                                                                                                       
